@@ -1,0 +1,8 @@
+/home/moj/ros2_workspace
+├── config
+│   └── setup_notes.txt
+├── logs
+├── README.md
+└── src
+
+3 directories, 2 files
